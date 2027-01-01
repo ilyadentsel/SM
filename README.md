@@ -4,14 +4,6 @@ Create and update steel material schedules by phase in Tekla Structures 2020.
 
 Review assembly categories, check steel weights and preview changes before updating a drawing. The interface is in Russian.
 
-## Run
-
-1. Download the [latest release](https://github.com/ilyadentsel/SM/releases/latest) and extract the ZIP on Windows.
-2. Open your model in Tekla Structures 2020 and run `FastSM.exe`. Select a phase with **Выбор стадии** and review **Проверить**.
-3. In a drawing, use **Указать точку** to place the top-left corner or **Обновить СМ** to compare and update an existing schedule.
-
-Keep the generated DXF and its companion files together in the model's FastSM directory. Review automatic category assignments before use. Some rules depend on phase numbers, Russian assembly names and mark prefixes.
-
 ## Build and test
 
 The build expects Tekla Structures 2020 under `C:\TeklaStructures\2020.0`, including Organizer, and the 64-bit .NET Framework C# compiler. Run in PowerShell from the repository root.
@@ -22,6 +14,14 @@ The build expects Tekla Structures 2020 under `C:\TeklaStructures\2020.0`, inclu
 ```
 
 The offline test uses synthetic weights and writes test DXF files locally.
+
+## Run
+
+1. Open a model in Tekla Structures 2020 and run `FastSM.exe` from the build directory.
+2. Select a phase with **Выбор стадии** and review **Проверить**.
+3. In a drawing, use **Указать точку** to place the top-left corner or **Обновить СМ** to compare and update an existing schedule.
+
+Keep the generated DXF and its companion files together in the model's FastSM directory. Review automatic category assignments before use. Some rules depend on phase numbers, Russian assembly names and mark prefixes.
 
 ## Optional ribbon buttons
 
